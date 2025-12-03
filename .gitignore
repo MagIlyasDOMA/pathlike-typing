@@ -1,0 +1,5 @@
+/build/
+/dist/
+/.venv/
+/pathlike_typing.egg-info/
+/.idea/
